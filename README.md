@@ -22,7 +22,7 @@ Minha trajetória inclui a Diretoria de Tecnologia da Informação da Prefeitura
 | [iArujá 2026](https://github.com/robertoaktos-maker/iaruja2026) | Protótipo cívico independente com mapas, indicadores e fluxos demonstrativos de demandas urbanas. Frontend em desenvolvimento; sem vínculo oficial com órgãos públicos. |
 | STARK | Sistema pessoal de conhecimento e memória, com notas em Markdown, busca local e fluxos de revisão. Projeto local; o conteúdo pessoal permanece privado. |
 | GraxaZero | Sistema desktop para gestão de oficinas mecânicas e vistoria de veículos em 3D, com módulos em homologação. |
-| Agente Contábil | Sistema local voltado a rotinas de escritórios contábeis, departamento pessoal e cálculos tributários. |
+| [Agente Contábil](https://github.com/robertoaktos-maker/agente-contabil) | Sistema local voltado a rotinas de escritórios contábeis, departamento pessoal e cálculos tributários. |
 | Pi-Sentinel | Projeto de monitoramento e gestão de rede local em Raspberry Pi. |
 
 Os projetos têm estágios e modelos de distribuição distintos. Os links identificam os repositórios públicos disponíveis; a lista não pressupõe que todos os produtos tenham código aberto.
